@@ -17,3 +17,4 @@ jobs:
           path: |
             build/libs/*.jar
             packs/*
+ 
