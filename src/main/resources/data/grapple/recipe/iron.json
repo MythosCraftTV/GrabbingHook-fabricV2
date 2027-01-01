@@ -4,7 +4,7 @@
   "pattern": ["  S", " SF", "S E"],
   "key": { "S": "minecraft:stick", "F": "minecraft:string", "E": "minecraft:iron_ingot" },
   "result": {
-    "id": "minecraft:fishing_rod",
+    "id": "minecraft:carrot_on_a_stick",
     "components": {
       "minecraft:item_name": "Eisen-Greifhaken",
       "minecraft:item_model": "grapple:iron_grappling_hook",
