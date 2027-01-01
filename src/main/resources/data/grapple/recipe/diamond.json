@@ -4,7 +4,7 @@
   "pattern": ["  S", " SF", "S D"],
   "key": { "S": "minecraft:stick", "F": "minecraft:string", "D": "minecraft:diamond" },
   "result": {
-    "id": "minecraft:fishing_rod",
+    "id": "minecraft:warped_fungus_on_a_stick",
     "components": {
       "minecraft:item_name": "Diamant-Greifhaken",
       "minecraft:item_model": "grapple:diamond_grappling_hook",
