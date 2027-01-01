@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "grapple",
+  "version": "1.0.0",
+  "name": "Greifhaken",
+  "environment": "*",
+  "entrypoints": { "main": ["de.grapple.Grapple"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.1", "java": ">=25", "fabric-api": "*" }
+}
